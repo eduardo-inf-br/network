@@ -1,130 +1,231 @@
 # Network Lab
 
-Material de consulta e laboratório sobre **administração e diagnóstico
-de redes em ambientes Linux**. O projeto reúne explicações e exemplos
-práticos de comandos utilizados para verificar interfaces, testar
-conectividade, analisar rotas, consultar informações DNS e examinar
-parâmetros de hardware de rede.
+## Administração e diagnóstico de redes Linux
 
-## Objetivo
+O **Network Lab** é um material de referência e aprendizado sobre
+administração, configuração e diagnóstico de redes em ambientes Linux.
+Apresenta conceitos, comandos de terminal e exemplos práticos que
+auxiliam na compreensão do funcionamento das interfaces de rede, da
+conectividade entre dispositivos, do roteamento e da resolução de nomes.
 
-Apresentar ferramentas de linha de comando que auxiliam administradores
-de sistemas e redes na configuração, inspeção e resolução de problemas
-de conectividade em computadores Linux.
+O conteúdo é direcionado a estudantes, profissionais de Tecnologia da
+Informação, administradores de sistemas e administradores de redes que
+desejam consultar ferramentas utilizadas no gerenciamento de ambientes
+conectados.
 
-## Conteúdo
+## Objetivos
 
-O material aborda os seguintes comandos e recursos:
+-   Apresentar comandos essenciais para diagnóstico e administração de
+    redes Linux.
+-   Demonstrar como consultar interfaces, endereços IP e endereços MAC.
+-   Verificar a conectividade entre computadores e servidores.
+-   Compreender o caminho percorrido pelos pacotes em uma rede.
+-   Consultar tabelas de roteamento e resolução de nomes DNS.
+-   Conhecer parâmetros de funcionamento de interfaces Ethernet.
+-   Introduzir conceitos de redes virtuais.
 
-1.  **`ifconfig`** --- consulta e configuração de interfaces de rede,
-    incluindo endereços IP e MAC, MTU e estado da interface.
-2.  **`ping`** --- teste de conectividade entre o computador local e um
-    destino, observando as respostas e o tempo de ida e volta dos
-    pacotes.
-3.  **`traceroute`** --- identificação dos saltos intermediários
-    percorridos pelos pacotes até um destino.
-4.  **`netstat`** --- consulta de conexões de rede, estatísticas e
-    tabelas de roteamento.
-5.  **`nslookup`** --- consulta a servidores DNS para obter informações
-    associadas a nomes de domínio.
-6.  **`dig`** --- ferramenta de consulta detalhada de registros DNS,
-    útil para análise e diagnóstico de resolução de nomes.
-7.  **`route`** --- visualização e manipulação da tabela de roteamento
-    IP.
-8.  **`host`** --- consulta de informações DNS, incluindo a resolução de
-    nomes para endereços IP e a consulta de tipos de registros.
-9.  **`arp`** --- consulta da tabela ARP, que relaciona endereços IPv4 a
-    endereços físicos (MAC) na rede local.
-10. **`ethtool`** --- inspeção de parâmetros da interface Ethernet, como
-    velocidade, duplex, negociação automática e estado do link.
-11. **`hostname`** --- identificação do nome atribuído ao computador na
-    rede.
-12. **Configuração de conexão de rede** --- visão geral da configuração
-    de parâmetros como endereço IP, gateway e DNS por meio da interface
-    gráfica do Linux.
+## Conteúdo do laboratório
 
-## Organização do repositório
+### 1. `ifconfig` --- configuração de interfaces
 
-``` text
-network/
-├── css/        # Folhas de estilo
-├── fonts/      # Arquivos de fontes
-├── images/     # Imagens e recursos gráficos
-├── js/         # Scripts JavaScript do site
-├── scripts/    # Bibliotecas e scripts auxiliares
-├── index.html  # Página principal com o conteúdo do laboratório
-└── README.md   # Documentação do projeto
-```
+Apresenta a consulta e a configuração de interfaces de rede. Permite
+visualizar endereços IP e MAC, máscara de rede, MTU, estatísticas de
+tráfego e estado das interfaces. O material também demonstra operações
+de ativação, desativação e alteração de parâmetros.
 
-## Tecnologias e recursos
-
--   **HTML5** para estruturar o conteúdo.
--   **CSS3** para apresentação visual.
--   **JavaScript** para recursos e interações da página.
--   **Bootstrap** e bibliotecas auxiliares utilizadas pelo template do
-    site.
-
-## Exemplos de uso
-
-Os comandos abaixo ilustram consultas comuns em sistemas Linux:
+Exemplos:
 
 ``` bash
-# Exibir informações das interfaces de rede
 ifconfig
+ifconfig ens33
+ifconfig -a
+```
 
-# Testar conectividade com um destino
-ping -c 4 exemplo.com
+### 2. `ping` --- teste de conectividade
 
-# Consultar o caminho até um destino
+Utiliza mensagens ICMP para verificar se um destino está acessível e
+observar o tempo de resposta e a perda de pacotes.
+
+``` bash
+ping 192.168.100.10
+ping -c 5 exemplo.com
+```
+
+### 3. `traceroute` --- rastreamento de rota
+
+Exibe os saltos intermediários percorridos pelos pacotes até um destino.
+É útil para investigar caminhos de rede e identificar possíveis pontos
+de interrupção ou lentidão.
+
+``` bash
 traceroute exemplo.com
+```
 
-# Consultar informações DNS
+### 4. `netstat` --- estatísticas de rede
+
+Permite consultar conexões, estatísticas de protocolos e tabelas de
+roteamento.
+
+``` bash
+netstat -r
+```
+
+### 5. `nslookup` --- consultas DNS
+
+Consulta servidores DNS para obter informações relacionadas a nomes de
+domínio e seus respectivos endereços IP.
+
+``` bash
 nslookup exemplo.com
+```
+
+### 6. `dig` --- diagnóstico DNS
+
+Realiza consultas detalhadas ao DNS e permite analisar registros e
+respostas, sendo útil para investigar problemas de resolução de nomes.
+
+``` bash
 dig exemplo.com
-host exemplo.com
+dig exemplo.com MX
+```
 
-# Exibir a tabela de roteamento
+### 7. `route` --- tabela de roteamento
+
+Exibe e permite manipular rotas IP, incluindo rotas de rede e gateway
+padrão.
+
+``` bash
+route
 route -n
+```
 
-# Consultar entradas ARP
+Exemplos de operações de rota:
+
+``` bash
+sudo route add -net 192.168.1.0/24 gw 192.168.100.10
+sudo route del -net 192.168.1.0/24 gw 192.168.100.10
+```
+
+### 8. `host` --- consulta de informações DNS
+
+Permite localizar endereços IP associados a nomes de domínio e consultar
+tipos específicos de registros DNS.
+
+``` bash
+host exemplo.com
+host -t MX exemplo.com
+```
+
+### 9. `arp` --- resolução de endereços
+
+Consulta a tabela ARP (Address Resolution Protocol), que relaciona
+endereços IPv4 a endereços físicos MAC na rede local.
+
+``` bash
 arp -e
+```
 
-# Consultar parâmetros de uma interface Ethernet
-ethtool eth0
+### 10. `ethtool` --- parâmetros Ethernet
 
-# Exibir o nome do computador
+Apresenta informações sobre interfaces Ethernet, como velocidade,
+duplex, negociação automática e detecção do link físico.
+
+``` bash
+sudo ethtool ens33
+```
+
+### 11. `hostname` --- identificação do computador
+
+Exibe o nome de host utilizado para identificar o computador no ambiente
+de rede.
+
+``` bash
 hostname
 ```
 
-> **Nota:** alguns comandos podem não estar instalados por padrão ou
-> podem ter sido substituídos por ferramentas mais recentes em
-> determinadas distribuições. Em sistemas Linux atuais, `ip` (pacote
-> `iproute2`) é frequentemente utilizado no lugar de `ifconfig` e
-> `route`; `ss` é uma alternativa moderna ao `netstat`. A
-> disponibilidade e a sintaxe podem variar conforme a distribuição.
+### 12. Conexão de rede --- configuração gráfica
 
-## Requisitos
+Apresenta a configuração de parâmetros de rede por meio da interface
+gráfica do sistema operacional, incluindo endereço IP, gateway e
+servidores DNS.
 
--   Um navegador web atualizado para visualizar a página.
--   Para executar os exemplos, um ambiente Linux com terminal.
--   Permissões administrativas (`sudo` ou usuário `root`) para operações
-    que alterem configurações de rede.
+## Conceitos de redes virtuais
 
-## Como visualizar
+Além dos comandos Linux, o conteúdo apresenta conceitos importantes
+relacionados à virtualização de redes:
 
-Abra o arquivo `index.html` em um navegador ou publique o conteúdo em um
-serviço de hospedagem de páginas estáticas.
+-   **vSwitch (Virtual Switch):** comutador virtual que controla e
+    direciona a comunicação entre máquinas e redes virtuais.
+-   **VLAN (Virtual Local Area Network):** tecnologia que permite
+    segmentar logicamente uma rede local, organizando dispositivos e
+    domínios de comunicação.
+-   **VPN (Virtual Private Network):** tecnologia que estabelece
+    conexões privadas e protegidas sobre uma infraestrutura de rede,
+    como a Internet.
 
-## Repositório
+## Tecnologias e ambiente
 
--   GitHub: https://github.com/eduardo-inf-br/network
+O laboratório utiliza exemplos de comandos executados em ambiente Linux
+e apresenta conceitos aplicáveis à administração de redes de
+computadores.
 
-## Aviso
+Ferramentas e tecnologias abordadas:
 
-Os comandos e exemplos são destinados a fins educacionais e
-administrativos. Antes de alterar interfaces, rotas ou parâmetros de
-rede em um ambiente em produção, avalie o impacto e mantenha uma forma
-de acesso alternativo ao sistema.
+-   Linux e terminal de linha de comando.
+-   Protocolos TCP/IP, ICMP, ARP e DNS.
+-   Interfaces Ethernet.
+-   Endereçamento IPv4 e IPv6.
+-   Roteamento IP.
+-   Redes virtuais: vSwitch, VLAN e VPN.
+
+## Observações sobre os comandos
+
+Alguns comandos apresentados, como `ifconfig`, `netstat`, `route` e
+`arp`, fazem parte do conjunto tradicional de ferramentas `net-tools`.
+Em distribuições Linux atuais, ferramentas mais recentes são
+frequentemente utilizadas como alternativas:
+
+  Ferramenta tradicional   Alternativa atual
+  ------------------------ -----------------------
+  `ifconfig`               `ip addr` e `ip link`
+  `netstat`                `ss`
+  `route`                  `ip route`
+  `arp`                    `ip neigh`
+
+A disponibilidade dos comandos pode variar conforme a distribuição Linux
+e os pacotes instalados. Algumas operações de configuração exigem
+privilégios administrativos.
+
+## Público-alvo
+
+-   Estudantes de redes de computadores.
+-   Profissionais de suporte técnico e infraestrutura.
+-   Administradores de sistemas Linux.
+-   Administradores de redes.
+-   Profissionais interessados em virtualização e conectividade.
+
+## Acesso ao laboratório
+
+Acesse a versão publicada do projeto:
+
+**[Network Lab ---
+Eduardo.Inf.Br](https://eduardo-inf-br.github.io/network/)**
+
+Repositório do projeto:
+
+**[GitHub ---
+eduardo-inf-br/network](https://github.com/eduardo-inf-br/network)**
+
+## Finalidade educacional
+
+Este laboratório tem como finalidade apoiar o estudo e a consulta de
+ferramentas utilizadas na administração de redes Linux. Os exemplos
+podem ser utilizados como referência em atividades de aprendizado,
+suporte técnico e diagnóstico de conectividade.
+
+Antes de executar comandos que alterem interfaces, endereços IP ou
+rotas, verifique os parâmetros do ambiente. Alterações incorretas podem
+interromper a conectividade do próprio sistema.
 
 ------------------------------------------------------------------------
 
