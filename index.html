@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+		<meta name="description" content="Magz is a HTML5 & CSS3 magazine template is based on Bootstrap 3.">
+		<meta name="author" content="Eduardo Schmidt">
+		<meta name="keyword" content="magz, html5, css3, template, magazine template">
+		<!-- Shareable -->
+		<meta property="og:title" content="HTML5 & CSS3 magazine template is based on Bootstrap 3" />
+		<meta property="og:type" content="article" />
+		<title>Eduardo.Inf.Br</title>
+		<!-- Favicon -->
+		<link rel="icon" type="image/png" href="images/favicon.png">
+		<!-- Bootstrap -->
+		<link rel="stylesheet" href="scripts/bootstrap/bootstrap.min.css">
+		<!-- IonIcons -->
+		<link rel="stylesheet" href="scripts/ionicons/css/ionicons.min.css">
+		<!-- Toast -->
+		<link rel="stylesheet" href="scripts/toast/jquery.toast.min.css">
+		<!-- OwlCarousel -->
+		<link rel="stylesheet" href="scripts/owlcarousel/dist/assets/owl.carousel.min.css">
+		<link rel="stylesheet" href="scripts/owlcarousel/dist/assets/owl.theme.default.min.css">
+		<!-- Magnific Popup -->
+		<link rel="stylesheet" href="scripts/magnific-popup/dist/magnific-popup.css">
+		<link rel="stylesheet" href="scripts/sweetalert/dist/sweetalert.css">
+		<!-- Custom style -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/menu-style.css">
+		<link rel="stylesheet" href="css/skins/all.css">
+		<link rel="stylesheet" href="css/demo.css">
+	</head>
+
+	<body>
+		<header>
+			<div class="container">
+				<div class="row">
+					<div class="col-md-6 col-sm-12">
+						<div class="line">
+							<div>CYBER ELITE</div>
+						</div>
+						<div class="author">
+							<figure>
+								<img src="images/author.jpg">
+							</figure>
+							<div class="details">
+								<div class="job">LAB Profissional TI</div>
+								<img src="images/logo.png" class="img-responsive" alt="Logo">
+								<p>Obter uma visão culturalmente diversificada para o futuro 
+									em busca de novos conhecimentos com ideias, objetivos e sonhos.
+									<br>Impulsionando o desenvolvimento dos sistemas conectados 
+									e inteligentes; valorizar independência, objetividade e inovação.</p>
+								<ul class="social trp sm">
+									<li>
+										<a href="https://www.linkedin.com/in/eduardosantosschmidt" class="linkedin">
+											<svg><rect/></svg>
+											<i class="ion-social-linkedin"></i>
+										</a>
+									</li>
+									<li>
+										<a href="https://api.whatsapp.com/send?phone=5551991119494&text=Oi,%20Eduardo!" class="whatsapp">
+											<svg><rect/></svg>
+											<i class="ion-social-whatsapp"></i>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.instagram.com/du.1973/" class="instagram">
+											<svg><rect/></svg>
+											<i class="ion-social-instagram"></i>
+										</a>
+									</li>
+									<li>
+										<a href="https://github.com/eduardo-inf-br" class="github">
+											<svg><rect/></svg>
+											<i class="ion-social-github"></i>
+										</a>
+									</li>
+									<li>
+										<a href="https://www.facebook.com/eduardosantosschmidt" class="facebook">
+											<svg><rect/></svg>
+											<i class="ion-social-facebook"></i>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="col-md-12">        
+							<ol class="breadcrumb">
+								<br><br>
+								<li><a href="https://informatizar.netlify.app/network/adress-ipv4-pg01" target="_blank">Labs</a></li>
+								<li class="active">Network</li>
+							</ol>
+							<h3 class="page-title">Network Lab</h3>
+							<p align="justify">Computadores com sistemas operacionais Linux também fazem parte da rede, seja ela pequena ou grande, por 
+								sua natureza multitarefa e multiusuário. Manter o sistema e a rede em funcionamento é uma tarefa do trabalho 
+								do administrador do sistema/rede.
+							</p>
+
+							<br>
+							<h1 class="title-col">01. comando ifconfig</h1>
+							<br>
+							<p align="justify">
+								O comando ifconfig (interface configurator) é usado para inicializar uma interface, atribuir um endereço IP 
+								à interface e ativar ou desativar a interface sob demanda. Com este comando, pode-se visualizar o endereço IP 
+								e o endereço de hardware - MAC atribuído na interface e o tamanho da MTU (unidade máxima de transmissão).
+							</p>
+
+							<br>
+							<span class="bold"># ifconfig</span>
+							<pre><b>root@desktop-Mint:/# ifconfig</b>
+ens33: flags=4163  mtu 1500
+	inet 192.168.100.52  netmask 255.255.255.0  broadcast 192.168.100.255
+	inet6 2804:1b0:1602:fa48:b571:abdc:2552:bbe5  prefixlen 64  scopeid 0x0
+	inet6 2804:1b0:1602:fa48:df91:1865:51e8:a7c4  prefixlen 64  scopeid 0x0
+	inet6 fe80::79da:71cd:80eb:c902  prefixlen 64  scopeid 0x20
+	ether 00:0c:29:ac:1a:38  txqueuelen 1000  (Ethernet)
+	RX packets 15968  bytes 12643707 (12.6 MB)
+	RX errors 0  dropped 27  overruns 0  frame 0
+	TX packets 1995  bytes 223436 (223.4 KB)
+	TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73  mtu 65536
+	inet 127.0.0.1  netmask 255.0.0.0
+	inet6 ::1  prefixlen 128  scopeid 0x10
+	loop  txqueuelen 1000  (Loopback Local)
+	RX packets 383  bytes 41833 (41.8 KB)
+	RX errors 0  dropped 0  overruns 0  frame 0
+	TX packets 383  bytes 41833 (41.8 KB)
+	TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0</pre>
+							<p align="justify">
+								O comando ifconfig utilizando a interface (eth0) ou (ens33) mostra apenas detalhes específicos 
+								da interface, como o Endereço IP, o Endereço MAC, etc. Com a opção digitando no final do comando 
+								atribuindo -a poderemos visualizar todos os detalhes disponíveis da interface, inclusive também 
+								se a interface de rede estiver desativada.
+							</p>
+
+							<br>
+							<span class="bold"># ifconfig eth0 ou ifconfig ens33</span>
+							<pre><b>root@desktop-Mint:/# ifconfig ens33</b>
+ens33: flags=4163  mtu 1500
+	inet 192.168.100.52  netmask 255.255.255.0  broadcast 192.168.100.255
+	inet6 fe80::79da:71cd:80eb:c902  prefixlen 64  scopeid 0x20
+	ether 00:0c:29:ac:1a:38  txqueuelen 1000  (Ethernet)
+	RX packets 39  bytes 5507 (5.5 KB)
+	RX errors 0  dropped 0  overruns 0  frame 0
+	TX packets 75  bytes 8075 (8.0 KB)
+	TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0</pre>
+							<br>
+							<p align="justify">
+								<strong>Atribuindo endereço IP e gateway</strong>
+								<br>Atribuir um endereço IP e um gateway para fazer a interface 
+								(eth0 ou ens33) em tempo real. E assim a configuração será 
+								removida na reinicialização do sistema.
+								<br><code># ifconfig ens33 192.168.100.52 netmask 255.255.255.0</code>
+							</p>
+							<br>
+							<p align="justify">
+								<strong>Ativar ou desativar interface específica</strong>
+								<br>Para habilitar ou desabilitar uma interface específica no caso 
+								de (eth0 ou ens33). Logo assim utilizaremos os respectivos comandos 
+								de exemplo da seguinte maneira.
+								<br><br>
+								<strong>Ativar ens33</strong>
+								<br><code># ifup ens33</code>
+								<br>
+								<strong>Desativar ens33</strong>
+								<br><code># ifdown ens33</code>
+							</p>
+							<br>
+							<p align="justify">
+								<strong>Configurando o tamanho da MTU</strong>
+								<br>Por padrão o tamanho da MTU é 1500. No entanto assim poderemos definir 
+								o tamanho necessário da MTU com o comando abaixo. Substitua XXXX pelo tamanho.
+								<br><code># ifconfig eth0 mtu XXXX</code>
+								<br><br>
+								<strong>Definir interface no modo promíscuo</strong>
+								<br>Na interface de rede apenas pacotes recebidos pertence a essa NIC específica. 
+								Se caso configurarmos a interface no modo promíscuo, ela receberá todos os pacotes. 
+								Isso é muito útil para capturar pacotes e analisar posteriormente. Para isso poderá 
+								precisarmos obtermos o acesso de superusuário.
+								<br><code># ifconfig eth0 - promisc</code>
+							</p>
+
+							<br>
+							<h1 class="title-col">02. comando ping</h1>
+							<br>
+							<p align="justify">
+								O comando PING (Packet Internet Groper) é a melhor maneira de testar a conectividade 
+								entre dois nós. Seja Rede de Área Local (LAN) ou Rede de Área Ampla (WAN). O ping usa 
+								o ICMP (Internet Control Message Protocol) para se comunicar com outros dispositivos. 
+								Pode-se executar ping no nome do host no endereço IP.
+							</p>
+
+							<br>
+							<span class="bold"># ping 192.168.100.10</span>
+							<pre><b>root@desktop-Mint:/# ping 192.168.100.10</b>
+PING 192.168.100.10 (192.168.100.10) 56(84) bytes of data.
+64 bytes de 192.168.100.10: icmp_seq=1 ttl=64 tempo=0.522 ms
+64 bytes de 192.168.100.10: icmp_seq=2 ttl=64 tempo=0.613 ms
+64 bytes de 192.168.100.10: icmp_seq=3 ttl=64 tempo=0.633 ms</pre>
+<p>ou</p>
+<pre><b>root@desktop-Mint:/# ping www.opensuselab.me</b>
+PING www.opensuselab.me (192.168.100.10) 56(84) bytes of data.
+64 bytes de _gateway (192.168.100.10): icmp_seq=1 ttl=64 tempo=0.424 ms
+64 bytes de _gateway (192.168.100.10): icmp_seq=2 ttl=64 tempo=0.621 ms
+64 bytes de _gateway (192.168.100.10): icmp_seq=3 ttl=64 tempo=0.655 ms</pre>
+							<br>
+							<div class="comments">
+								<div class="comment-list">	
+									<div class="item">
+										<div class="description">
+											No Linux, o comando ping continua sua execução até você 
+											interromper. Com a opção <b>-c</b> após <b>N</b> número 
+											de solicitação (resposta com êxito ou erro).
+										</div>
+									</div>
+								</div>
+							</div>
+							<pre><b>root@desktop-Mint:/# ping -c 5 www.opensuselab.me</b>
+PING www.opensuselab.me (192.168.100.10) 56(84) bytes of data.
+64 bytes de _gateway (192.168.100.10): icmp_seq=1 ttl=64 tempo=0.277 ms
+64 bytes de _gateway (192.168.100.10): icmp_seq=2 ttl=64 tempo=0.533 ms
+64 bytes de _gateway (192.168.100.10): icmp_seq=3 ttl=64 tempo=0.751 ms
+64 bytes de _gateway (192.168.100.10): icmp_seq=4 ttl=64 tempo=0.460 ms
+64 bytes de _gateway (192.168.100.10): icmp_seq=5 ttl=64 tempo=0.735 ms
+
+--- www.opensuselab.me estatísticas de ping ---
+5 pacotes transmitidos, 5 recebidos, 0% perda de pacote, tempo 4052ms
+rtt mín/méd/máx/mdev = 0.277/0.551/0.751/0.177 ms</pre>
+
+							<br>
+							<h1 class="title-col">03. comando traceroute</h1>
+							<br>
+							<p align="justify">
+								O traceroute é um utilitário de solução de problemas de rede que mostra o número 
+								de saltos necessários para chegar ao destino e também determina o caminho da viagem 
+								de pacotes. Traçando a rota para o endereço IP do servidor DNS global e capaz de 
+								chegar ao destino, ao qual também mostra o caminho desse pacote.
+							</p>
+
+							<br>
+							<span class="bold"># traceroute eduardo.inf.br</span>
+							<pre><b>root@desktop-Mint:/# traceroute eduardo.inf.br</b>
+traceroute to eduardo.inf.br (187.17.111.35), 30 hops max, 60 byte packets
+1  _gateway (192.168.100.10)  0.503 ms  0.685 ms  0.563 ms
+2  192.168.77.2 (192.168.77.2)  1.890 ms  1.827 ms  1.769 ms</pre>
+
+							<br>
+							<h1 class="title-col">04. comando netstat</h1>
+							<br>
+							<p align="justify">
+								O comando Netstat (Network Statistics) exibe informações de conexão, informações 
+								da tabela de roteamento como por exemplo atribuindo ao comando a opção <b>-r</b>.
+							</p>
+
+							<br>
+							<span class="bold"># netstat -r</span>
+							<pre><b>root@desktop-Mint:/# netstat -r</b>
+Tabela de Roteamento IP do Kernel
+	Destino         Roteador        MáscaraGen.    Opções   MSS Janela  irtt Iface
+	default         _gateway        0.0.0.0         UG        0 0          0 ens33
+	link-local      0.0.0.0         255.255.0.0     U         0 0          0 ens33
+	192.168.100.0   0.0.0.0         255.255.255.0   U         0 0          0 ens33</pre>
+							<br>
+							<div class="comments">
+								<div class="comment-list">	
+									<div class="item">
+										<div class="description">
+											Em computação <b>"netstat"</b> (de network statistics, em português estatísticas de rede) 
+											é uma ferramenta utilitária de rede que através por linha de comando exibe conexões 
+											de rede para TCP ou Transmission Control Protocol (entrada e saída), e também para 
+											o UDP - User Datagram Protocol, tabelas de roteamento e a várias interfaces de rede, 
+											para interfaces definidas por softwares, e estatísticas de protocolo de rede.
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<br>
+							<h1 class="title-col">05. comando nslookup</h1>
+							<br>
+							<p align="justify">
+								O comando nslookup também é usado para descobrir consultas relacionadas ao DNS. 
+								Os exemplos a seguir mostram um registro (endereço IP) de eduardo.inf.br.
+							</p>
+
+							<br>
+							<span class="bold"># nslookup www.eduardo.inf.br</span>
+							<pre><b>root@desktop-Mint:/# nslookup www.eduardo.inf.br</b>
+Server:		127.0.0.53
+Address:	127.0.0.53#53
+
+Non-authoritative answer:
+Name:	www.eduardo.inf.br
+Address: 187.17.111.35</pre>
+						</div>
+					</div>
+					
+					<br>
+					<div class="col-md-5 col-sm-12">
+						<aside>
+							<ul class="nav nav-tabs nav-justified" role="tablist">
+								<li class="active">
+									<a href="#recomended" aria-controls="recomended" role="tab" data-toggle="tab">
+										Caracterizando
+									</a>
+								</li>
+								<li>
+									<a href="#comments" aria-controls="comments" role="tab" data-toggle="tab">
+										Virtualizando
+									</a>
+								</li>
+							</ul>
+							<div class="tab-content">
+								<div class="tab-pane active" id="recomended">
+									<article class="article-fw">
+										<div class="inner">
+											<figure>
+												<a href="#!">
+													<img src="images/network-img.jpg" alt="Sample Article">
+												</a>
+											</figure>
+											<div class="details">
+												<div class="detail">
+													<div class="time">Maio 11, 2022</div>
+												</div>
+												<h1>Olá, Bem-vido! Redes Virtuais</h1>
+												<p>
+													A rede virtual permite que dispositivos em vários locais funcionem 
+													com os mesmos recursos que uma rede física tradicional. 
+												</p>
+											</div>
+										</div>
+									</article>
+								</div>
+								<div class="tab-pane comments" id="comments">
+									<div class="comment-list sm">
+										<div class="item">
+											<div class="user">                                
+												<figure>
+													<img src="images/www-icon.png" alt="User Picture">
+												</figure>
+												<div class="details">
+													<h5 class="name">vSwitch - Switch Virtual</h5>
+													<div class="time">Redes de Computadores</div>
+													<div class="description">
+														Controlar e direcionar a comunicação entre a rede física.
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="item">
+											<div class="user">                                
+												<figure>
+													<img src="images/www-icon.png" alt="User Picture">
+												</figure>
+												<div class="details">
+													<h5 class="name">vLAN - Rede Local Virtual</h5>
+													<div class="time">Redes de Computadores</div>
+													<div class="description">
+														Conectar dispositivos, compartilhar e armazenar recursos.
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="item">
+											<div class="user">                                
+												<figure>
+													<img src="images/www-icon.png" alt="User Picture">
+												</figure>
+												<div class="details">
+													<h5 class="name">VPN - Rede Privada Virtual</h5>
+													<div class="time">Redes de Computadores</div>
+													<div class="description">
+														Criar conexão segura entre uma rede e outra pela Internet.
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</aside>
+
+						<aside>
+							<br>
+							<div class="aside-body">
+								<h1 class="title-col">06. comando dig</h1>
+								<br>
+								<p align="justify">
+									Dig (domínio informações groper) consulta informações relacionadas ao DNS, como um 
+									registro, CNAME, registro MX etc. Este comando é muito utilizado principalmente para 
+									podermos solucionar problemas de consultas que são relacionadas ao DNS.
+								</p>
+
+								<br>
+								<span class="bold"># dig www.eduardo.inf.br</span>
+								<pre><b>root@desktop-Mint:/# dig www.eduardo.inf.br</b>
+; <<>> DiG 9.16.1-Ubuntu <<>> eduardo.inf.br
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28223
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 65494
+;; QUESTION SECTION:
+;eduardo.inf.br.			IN	A
+
+;; ANSWER SECTION:
+eduardo.inf.br.		1538	IN	A	187.17.111.35
+
+;; Query time: 0 msec
+;; SERVER: 127.0.0.53#53(127.0.0.53)
+;; WHEN: qui abr 06 15:09:40 -03 2023
+;; MSG SIZE  rcvd: 59 </pre>
+								
+								<br>
+								<h1 class="title-col">07. comando route</h1>
+								<br>
+								<p align="justify">
+									O comando route também nos mostra e manipula a tabela de roteamento IP. Para 
+									visualizar a tabela de roteamento padrão no Linux, digite o seguinte comando.
+								</p>
+
+								<br>
+								<span class="bold"># route</span>
+								<pre><b>root@desktop-Mint:/# route</b>
+Tabela de Roteamento IP do Kernel
+	Destino         Roteador        MáscaraGen.    Opções Métrica Ref   Uso Iface
+	default         _gateway        0.0.0.0         UG    100    0        0 ens33
+	link-local      0.0.0.0         255.255.0.0     U     1000   0        0 ens33
+	192.168.100.0   0.0.0.0         255.255.255.0   U     100    0        0 ens33</pre>
+								<br>
+								<p align="justify">
+									<strong>Adição, exclusão de rotas e Gateway padrão:</strong>
+									<br><br>
+									<strong>Adicionando rota</strong>
+									<br><code># route add -net 192.168.1.0/24 gw 192.168.100.10</code>
+									<br><br>
+									<strong>Exclusão de rota</strong>
+									<br><code># route del -net 192.168.1.0/24 gw 192.168.100.10</code>
+								</p>
+								<br>
+								<div class="comments">
+									<div class="comment-list">	
+										<div class="item">
+											<div class="description">
+												Muitas distribuições Linux não possuem o comando route pré-instalado. Para 
+												instalá-lo, use os seguintes comandos de acordo com sua distribuição Linux.
+											</div>
+										</div>
+									</div>
+								</div>
+								<strong>no Debian/Ubuntu</strong>
+								<br><code>$ sudo apt-get install net-tools</code>
+								<br><br>
+								<strong>no CentOS/RedHat</strong>
+								<br><code>$ sudo yum install net-tools</code>
+								<br><br>
+								<strong>no Fedora OS</strong>
+								<br><code>$ sudo dnf install net-tools</code>
+
+								<br><br>
+								<h1 class="title-col">08. comando host</h1>
+								<br>
+								<p align="justify">
+									O comando host é utilizado para um determinado nome localizar seu IP, podendo 
+									através do IP nomear o IPv4 ou IPv6. Da mesma forma consultar registros DNS.
+								</p>
+
+								<br>
+								<span class="bold"># host www.opensuselab.me</span>
+								<pre><b>root@desktop-Mint:/# host www.opensuselab.me</b>
+www.opensuselab.me has address 192.168.100.10</pre>
+								<br>
+								<div class="comments">
+									<div class="comment-list">	
+										<div class="item">
+											<div class="description">
+												Utilizando a opção <b>-t</b>, poderemos descobrir 
+												registros de recursos DNS como CNAME, NS, MX, SOA, etc.
+											</div>
+										</div>
+									</div>
+								</div>
+								<span class="bold"># host -t CNAME www.redhat.com</span>
+								<pre><b>root@desktop-Mint:/# host -t CNAME www.redhat.com</b>
+www.redhat.com is an alias for ds-www.redhat.com.edgekey.net.</pre>
+
+								<br>
+								<h1 class="title-col">09. comando arp</h1>
+								<br>
+								<p align="justify">
+									O comando ARP (Address Resolution Protocol) é utilizado para exibir ou adicionar 
+									o conteúdo das tabelas ARP do kernel, como podemos observar no comando abaixo.
+								</p>
+
+								<br>
+								<span class="bold"># arp -e</span>
+								<pre><b>root@desktop-Mint:/# arp -e</b>
+Endereço                 TipoHW  EndereçoHW          Flags Mascara         Iface
+_gateway                 ether   00:0c:29:25:7d:4b   C                     ens33</pre>
+
+								<br>
+								<h1 class="title-col">10. comando ethtool</h1>
+								<br>
+								<p align="justify">
+									O ethtool é uma substituição do mii-tool. É para visualizar, definir a velocidade 
+									e o duplex da placa de interface de rede (NIC). Assim podemos configurar o duplex 
+									permanentemente em /etc /sysconfig /network-scripts /ifcfg-eth0 ou ifcfg-ens33.
+								</p>
+
+								<br>
+								<span class="bold"># ethtool ens33</span>
+								<pre><b>root@desktop-Mint:/# ethtool ens33</b>
+Settings for ens33:
+	Supported ports: [ TP ]
+	Supported link modes:	10baseT/Half 10baseT/Full
+				100baseT/Half 100baseT/Full
+				1000baseT/Full 
+	Supported pause frame use: No
+	Supports auto-negotiation: Yes
+	Supported FEC modes: Not reported
+	Advertised link modes:	10baseT/Half 10baseT/Full
+				100baseT/Half 100baseT/Full
+				1000baseT/Full 
+	Advertised pause frame use: No
+	Advertised auto-negotiation: Yes
+	Advertised FEC modes: Not reported
+	Speed: 1000Mb/s
+	Duplex: Full
+	Port: Twisted Pair
+	PHYAD: 0
+	Transceiver: internal
+	Auto-negotiation: on
+	MDI-X: off (auto)
+	Supports Wake-on: d
+	Wake-on: d
+	Current message level: 0x00000007 (7)
+				drv probe link
+	Link detected: yes</pre>
+
+								<br>
+								<h1 class="title-col">11. comando hostname</h1>
+								<br>
+								<p align="justify">
+									Executamos o comando hostname para se ver o nome do host identificado em uma rede. 
+									Assim definirmos o nome do host permanentemente na pasta /etc /sysconfig /network. 
+									Reinicia-se o serviço após definir o nome de host adequado.
+								</p>
+
+								<br>
+								<span class="bold"># hostname</span>
+								<pre><b>root@desktop-Mint:/# hostname</b>
+desktop-Mint</pre>
+
+								<br>
+								<h1 class="title-col">12. conexão de rede</h1>
+								<br>
+								<p align="justify">
+									Utilize conexões de rede localizada no rodapé do sistema operacional para definir 
+									as configurações obtendo uma interface gráfica do usuário. Também pode ser usada 
+									para configurar o endereço IP, gateway, DNS, etc., mostrado na imagem abaixo.
+								</p>
+								<article class="article col-md-12">
+									<div class="inner" data-magnific="gallery">
+										<figure>
+											<a href="images/network-mint.png" style="background-image: url('images/network-mint.png');">
+												<img src="images/network-mint.png" alt="Sample Article">
+											</a>
+										</figure>
+									</div>
+									<br>
+								</article>
+							</div>
+						</aside>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- Start footer -->
+		<footer class="footer">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-3 col-sm-6 col-xs-12">
+						<div class="block">
+							<h1 class="block-title">Company Info</h1>
+							<div class="block-body">
+								<figure class="foot-logo">
+									<img src="images/logo-light.png" class="img-responsive" alt="Logo">
+								</figure>
+								<p class="brand-description">
+									Avanço constante da informática nos obriga a conhecer 
+									cada vez mais sobre ferramentas computacionais presentes.
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-3 col-sm-6 col-xs-12">
+						<div class="block">
+							<h1 class="block-title">Proxmox Tags</h1>
+							<div class="block-body">
+								<ul class="tags">
+									<li><a href="https://www.proxmox.com/en/" target="_blank">Início</a></li>
+									<li><a href="https://www.proxmox.com/en/training" target="_blank">Treinamento</a></li>
+									<li><a href="https://www.proxmox.com/en/downloads" target="_blank">Downloads</a></li>
+									<li><a href="https://www.proxmox.com/en/proxmox-ve" target="_blank">Virtualização</a></li>
+									<li><a href="https://www.proxmox.com/en/proxmox-backup-server" target="_blank">Backup</a></li>
+									<li><a href="https://www.proxmox.com/en/proxmox-mail-gateway" target="_">E-mail</a></li>
+									<li><a href="https://www.proxmox.com/en/partners" target="_blank">Parceiros</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-3 col-sm-6 col-xs-12">
+						<div class="block">
+							<h1 class="block-title">Website Menu</h1>
+							<div class="block-body">
+								<ul class="footer-nav-horizontal">
+									<li><a href="https://informatizar.netlify.app/posts/homepage.html" target="_blank">Home</a></li>
+									<li><a href="https://informatizar.netlify.app/distros.html" target="_blank">Distros</a></li>
+									<li><a href="https://informatizar.netlify.app/contact.html" target="_blank">Contato</a></li>
+									<li><a href="https://informatizar.netlify.app/index.html" target="_blank">Sobre</a></li>
+								</ul>
+								<p>A informática e a internet nos auxiliam e integram a partir de suas amplas funções, 
+									no processo de construção aprimorando práticas e conceitos sobre as tecnologias.</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-3 col-xs-12 col-sm-6">
+						<div class="block">
+							<h1 class="block-title">Information Host</h1>
+							<div class="block-body">
+								<p>Obtenha informações necessárias documentadas nesta homepage.
+								<br>Na pesquisa de futuros conteúdos.</p>
+								<a href="https://informatizar.netlify.app/resource/developer.html" target="_blank" class="btn btn-magz white">Professional TI <i class="ion-ios-arrow-thin-right"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!-- End Footer -->
+
+		<!-- JS -->
+		<script src="js/jquery.js"></script>
+		<script src="js/jquery.migrate.js"></script>
+		<script src="scripts/bootstrap/bootstrap.min.js"></script>
+		<script>var $target_end=$(".best-of-the-week");</script>
+		<script src="scripts/jquery-number/jquery.number.min.js"></script>
+		<script src="scripts/owlcarousel/dist/owl.carousel.min.js"></script>
+		<script src="scripts/magnific-popup/dist/jquery.magnific-popup.min.js"></script>
+		<script src="scripts/easescroll/jquery.easeScroll.js"></script>
+		<script src="scripts/sweetalert/dist/sweetalert.min.js"></script>
+		<script src="scripts/toast/jquery.toast.min.js"></script>
+		<script src="js/demo.js"></script>
+		<script src="js/e-magz.js"></script>
+		
+	</body>
+</html>
